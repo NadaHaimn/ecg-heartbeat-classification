@@ -1,12 +1,18 @@
 # ❤️ ECG Heartbeat Classification & Airline Delay DNN
 
-Applied machine learning and deep learning notebooks with an interactive **Streamlit** ECG waveform explorer and arrhythmia classifier.
+[![Open In Colab (ECG)](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NadaHaimn/ecg-heartbeat-classification/blob/main/ECG_Heartbeat_MITBIH_Classification_v2.ipynb)
+[![Open In Colab (Airline DNN)](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NadaHaimn/ecg-heartbeat-classification/blob/main/Airline_Delay_DNN.ipynb)
 
-## Contents
-- [`ecg_app.py`](ecg_app.py) — Streamlit web app for inspecting MIT-BIH ECG heartbeat waveforms (5 arrhythmia classes) and training/evaluating a Random Forest classifier.
-- [`ECG_Heartbeat_MITBIH_Classification_v2.ipynb`](ECG_Heartbeat_MITBIH_Classification_v2.ipynb) — MIT-BIH heartbeat classification notebook with SMOTE balancing, `StandardScaler`, Logistic Regression, `LinearSVC`, Decision Tree, and Random Forest.
-- [`Airline_Delay_DNN.ipynb`](Airline_Delay_DNN.ipynb) — Deep Neural Network (`TensorFlow/Keras`) multi-class classifier for airline delay causes with `sparse_categorical_crossentropy` and early stopping.
-- [`requirements.txt`](requirements.txt) — Python dependencies.
+Applied healthcare machine learning and deep learning notebooks paired with an interactive **Streamlit** MIT-BIH ECG waveform explorer and arrhythmia classifier.
+
+## Repository Contents
+
+| File | Description |
+| --- | --- |
+| [`ecg_app.py`](ecg_app.py) | Streamlit web app for inspecting MIT-BIH ECG heartbeat waveforms (5 arrhythmia classes) and training/evaluating a Random Forest classifier |
+| [`ECG_Heartbeat_MITBIH_Classification_v2.ipynb`](ECG_Heartbeat_MITBIH_Classification_v2.ipynb) | MIT-BIH heartbeat classification notebook (SMOTE, `StandardScaler`, Logistic Regression, `LinearSVC`, Decision Tree, Random Forest) |
+| [`Airline_Delay_DNN.ipynb`](Airline_Delay_DNN.ipynb) | Multi-class `TensorFlow/Keras` Deep Neural Network for airline delay causes (`sparse_categorical_crossentropy`, EarlyStopping) |
+| [`requirements.txt`](requirements.txt) | Validated Python dependencies (`streamlit`, `scikit-learn`, `pandas`, `numpy`, `matplotlib`, `seaborn`) |
 
 ## Quick Start
 
